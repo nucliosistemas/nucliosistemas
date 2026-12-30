@@ -8,7 +8,7 @@ Equipe, dono e cliente final no mesmo sistema, sem adaptar um programa genérico
 | Sistema | O que faz |
 |---|---|
 | **Nuclio Onco** | Gestão para clínicas de oncologia: agenda de sessões, autorizações de convênio, farmácia e estoque, faturamento. |
-| **Nuclio Auto** | Gestão para revendas de carros: estoque, vendas e clientes, vitrine online e financeiro. *Em breve.* |
+| **Nuclio Auto** | Gestão para revendas de carros: estoque, vendas e clientes, vitrine online e financeiro. [Teste 30 dias grátis, sem cartão](https://auto.nucliosistemas.com.br/cadastro). |
 
 ### Como a gente trabalha
 
